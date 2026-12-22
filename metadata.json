@@ -1,0 +1,6 @@
+{
+  "name": "Hubballi Smart Waste AI",
+  "description": "Academic prototype for AI-assisted smart waste management, bin fill monitoring, route optimization, waste classification, and citizen reporting in Hubballi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
